@@ -1,0 +1,870 @@
+/* =========================
+   1. COMMON CSS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #3b2115;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   2. HEADER
+========================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #3b2115;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 30px;
+}
+
+.logo h1 span {
+    color: #e87527;
+}
+
+.logo p {
+    color: #ffecd7;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #ff9b45;
+}
+
+
+/* =========================
+   3. COMMON BUTTON
+========================= */
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: #e87527;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #8b3e1f;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   4. HOME PAGE
+========================= */
+
+.home {
+    min-height: 550px;
+    padding: 60px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-content {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #ffecd7;
+    color: #8b3e1f;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.home-content h1 {
+    font-size: 60px;
+    color: #3b2115;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #65412e;
+    max-width: 500px;
+}
+
+
+/* Home Food Slider */
+
+.food-slider {
+    flex: 1;
+    height: 400px;
+    max-width: 500px;
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(59, 33, 21, 0.2);
+}
+
+.food-slider .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.food-slider .slide.active {
+    opacity: 1;
+}
+
+.food-slider .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.food-badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: #e87527;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+
+/* Explore Section */
+
+.explore {
+    text-align: center;
+    padding: 60px 7%;
+    background-color: #ffecd7;
+}
+
+.explore h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.explore p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.explore-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.explore-categories span {
+    padding: 15px 22px;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    font-weight: bold;
+}
+
+
+/* =========================
+   5. MENU PAGE
+========================= */
+
+.menu-page {
+    background-color: #fff8f0;
+    color: #333;
+}
+
+.menu-page .navbar {
+    background-color: #e87527;
+    padding: 15px;
+    justify-content: center;
+}
+
+.menu-page .navbar a {
+    color: white;
+}
+
+.menu-page .navbar a:hover {
+    color: #3b2115;
+}
+
+.container {
+    padding: 30px 5%;
+}
+
+/* Food Categories */
+
+.category-1,
+.category-2,
+.category-3,
+.category-4 {
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.category-1 {
+    background-color: #fff0df;
+}
+
+.category-2 {
+    background-color: #ffeadb;
+}
+
+.category-3 {
+    background-color: #fff4d8;
+}
+
+.category-4 {
+    background-color: #fce4ec;
+}
+
+/* Category headings */
+
+.category-1 h2,
+.category-2 h2,
+.category-3 h2,
+.category-4 h2 {
+    width: 100%;
+    font-size: 30px;
+    color: #8b3e1f;
+    margin-bottom: 15px;
+}
+
+/* Food Cards */
+
+.card {
+    width: 230px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.food-name {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 12px 5px;
+    color: #3b2115;
+}
+
+.food-description {
+    font-size: 14px;
+    color: #777;
+    padding: 5px 12px;
+    line-height: 1.5;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e87527;
+    padding: 12px;
+}
+
+
+/* =========================
+   MENU PAGE FIX
+========================= */
+
+.menu-page {
+    background-color: #fff8f0;
+    color: #333;
+}
+
+/* Navigation */
+
+.menu-page .navbar {
+    background-color: #e87527;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 18px;
+    flex-wrap: wrap;
+}
+
+.menu-page .navbar a {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu-page .navbar a:hover {
+    color: #3b2115;
+}
+
+/* Main container */
+
+.menu-page .container {
+    padding: 30px 5%;
+}
+
+/* All food categories */
+
+.menu-page .category-1,
+.menu-page .category-2,
+.menu-page .category-3,
+.menu-page .category-4 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 15px;
+}
+
+/* Category backgrounds */
+
+.menu-page .category-1 {
+    background-color: #fff0df;
+}
+
+.menu-page .category-2 {
+    background-color: #ffeadb;
+}
+
+.menu-page .category-3 {
+    background-color: #fff4d8;
+}
+
+.menu-page .category-4 {
+    background-color: #fce4ec;
+}
+
+/* Main category headings only */
+
+.menu-page .category-1 > h2,
+.menu-page .category-2 > h1,
+.menu-page .category-3 > h1,
+.menu-page .category-4 > h1 {
+    width: 100%;
+    flex-basis: 100%;
+    font-size: 30px;
+    color: #8b3e1f;
+    margin-bottom: 15px;
+}
+
+/* Food cards */
+
+.menu-page .card {
+    width: 230px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.menu-page .card:hover {
+    transform: translateY(-7px);
+}
+
+/* Food images */
+
+.menu-page .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Food names inside cards */
+
+.menu-page .card h2 {
+    width: auto;
+    font-size: 21px;
+    color: #3b2115;
+    margin: 0;
+    padding: 15px 12px 5px;
+}
+
+/* Food descriptions */
+
+.menu-page .card p {
+    font-size: 14px;
+    color: #666;
+    padding: 5px 12px;
+    line-height: 1.5;
+}
+
+/* Prices */
+
+.menu-page .card span {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #e87527;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Menu responsive */
+
+@media (max-width: 768px) {
+
+    .menu-page .category-1,
+    .menu-page .category-2,
+    .menu-page .category-3,
+    .menu-page .category-4 {
+        padding: 20px 10px;
+        gap: 15px;
+    }
+
+    .menu-page .card {
+        width: 45%;
+    }
+
+    .menu-page .category-1 > h2,
+    .menu-page .category-2 > h1,
+    .menu-page .category-3 > h1,
+    .menu-page .category-4 > h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .menu-page .card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .menu-page .navbar {
+        gap: 15px;
+    }
+
+    .menu-page .navbar a {
+        font-size: 14px;
+    }
+}
+
+/* =========================
+   6. ABOUT PAGE
+========================= */
+
+.about-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 60px 7%;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #3b2115;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #65412e;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* What We Offer */
+
+.offers {
+    text-align: center;
+    padding: 60px 7%;
+    background-color: #ffecd7;
+}
+
+.offers h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.offer-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.offer-card {
+    width: 300px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-5px);
+}
+
+.offer-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #8b3e1f;
+}
+
+.offer-card p {
+    line-height: 1.7;
+    color: #65412e;
+}
+
+
+/* =========================
+   7. CONTACT PAGE
+========================= */
+
+.contact-hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffecd7;
+}
+
+.contact-hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+    color: #3b2115;
+}
+
+.contact-hero p {
+    font-size: 18px;
+    color: #65412e;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 50px 7%;
+}
+
+.contact-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h3 {
+    color: #8b3e1f;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #65412e;
+    line-height: 1.6;
+}
+
+.contact-form-box {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form-box h2 {
+    margin-bottom: 25px;
+    color: #3b2115;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #e87527;
+    box-shadow: 0 0 5px rgba(232, 117, 39, 0.2);
+}
+
+#contactForm textarea {
+    resize: vertical;
+}
+
+#success-message {
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   8. FOOTER
+========================= */
+
+.footer {
+    background-color: #3b2115;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   9. ANIMATION
+========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.home-content,
+.about-content,
+.offer-card,
+.contact-card {
+    animation: fadeIn 0.8s ease;
+}
+
+
+/* =========================
+   10. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 45px;
+    }
+
+    .home-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .food-slider {
+        width: 100%;
+        height: 350px;
+    }
+
+    .about-hero {
+        flex-direction: column;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form-box {
+        width: 100%;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+    .header {
+        padding: 20px;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .home {
+        padding: 40px 20px;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-content p {
+        font-size: 16px;
+    }
+
+    .food-slider {
+        height: 280px;
+    }
+
+    .explore h2,
+    .offers h2 {
+        font-size: 28px;
+    }
+
+    .category-1,
+    .category-2,
+    .category-3,
+    .category-4 {
+        padding: 20px 10px;
+        gap: 15px;
+    }
+
+    .category-1 h2,
+    .category-2 h2,
+    .category-3 h2,
+    .category-4 h2 {
+        font-size: 24px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .about-content h1 {
+        font-size: 32px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .contact-hero h1 {
+        font-size: 35px;
+    }
+
+    .contact-container {
+        padding: 30px 20px;
+    }
+
+    .contact-form-box {
+        padding: 20px;
+    }
+}
